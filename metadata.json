@@ -1,0 +1,6 @@
+{
+  "name": "Bauman Wreaths",
+  "description": "Year-round handmade wreaths, table centerpieces, and outdoor pots that change with the seasons — hand-procured from my own backyard and made right in my garage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
