@@ -1,7 +1,9 @@
 import { Product } from '../types';
 
+const imagePath = (filename: string) => `${import.meta.env.BASE_URL}src/assets/images/${filename}`;
+
 export const HERO_IMAGE = {
-  src: '/src/assets/images/hero_garage_wreath_1798255288141.jpg',
+  src: imagePath('hero_garage_wreath_1798255288141.jpg'),
   alt: 'Fresh evergreen wreaths hanging on a painted pegboard above a weathered wooden workbench in the Bauman family garage',
 };
 
@@ -41,7 +43,7 @@ export const PRODUCTS: Product[] = [
     name: 'Classic Balsam & Winterberry',
     category: 'wreaths',
     categoryLabel: 'Wreaths',
-    image: '/src/assets/images/product_balsam_wreath_1798255288771.jpg',
+    image: imagePath('product_balsam_wreath_1798255288771.jpg'),
     imageAlt: 'Handmade balsam fir and white pine wreath with red winterberries, sugar pinecones, and dark forest green velvet ribbon',
     basePrice: 54,
     summary: 'Backyard balsam fir, white pine, pinecones & red winterberry.',
@@ -62,7 +64,7 @@ export const PRODUCTS: Product[] = [
     name: 'Western Cedar & Eucalyptus',
     category: 'wreaths',
     categoryLabel: 'Wreaths',
-    image: '/src/assets/images/product_cedar_wreath_1798255288953.jpg',
+    image: imagePath('product_cedar_wreath_1798255288953.jpg'),
     imageAlt: 'Asymmetrical handmade wreath with blue-green cedar, seeded eucalyptus, juniper berries, and oatmeal linen ribbon',
     basePrice: 62,
     summary: 'Backyard red cedar, juniper berries & dried garden accents.',
@@ -82,7 +84,7 @@ export const PRODUCTS: Product[] = [
     name: 'Hearthside Table Centerpiece',
     category: 'centerpieces',
     categoryLabel: 'Centerpieces',
-    image: '/src/assets/images/product_table_centerpiece_1798255289758.jpg',
+    image: imagePath('product_table_centerpiece_1798255289758.jpg'),
     imageAlt: 'Low elongated evergreen dining centerpiece in a matte stone oval vessel with two ivory beeswax taper candles',
     basePrice: 48,
     summary: 'Backyard fir, cedar & two ivory beeswax tapers in ceramic.',
@@ -101,7 +103,7 @@ export const PRODUCTS: Product[] = [
     name: 'Birch & Red Twig Porch Pot',
     category: 'pots',
     categoryLabel: 'Outdoor Pots',
-    image: '/src/assets/images/product_birch_porch_pot_1798255290020.jpg',
+    image: imagePath('product_birch_porch_pot_1798255290020.jpg'),
     imageAlt: 'Tall winter porch planter in matte charcoal pot with three white birch poles, red twig dogwood, spruce tips, and frosted cones',
     basePrice: 74,
     summary: 'Backyard birch poles, red twig dogwood & fresh spruce.',
@@ -121,7 +123,7 @@ export const PRODUCTS: Product[] = [
     name: 'Magnolia & Brass Winter Urn',
     category: 'pots',
     categoryLabel: 'Outdoor Pots',
-    image: '/src/assets/images/product_iron_urn_pot_1798255290183.jpg',
+    image: imagePath('product_iron_urn_pot_1798255290183.jpg'),
     imageAlt: 'Cast-iron style footed winter urn filled with green cedar, white pine, glossy magnolia leaves, pinecones, and antique brass bells',
     basePrice: 82,
     summary: 'Backyard cedar, magnolia leaves & antique brass accents.',
